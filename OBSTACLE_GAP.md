@@ -1,3 +1,0 @@
-# Separated random obstacles
-Extract into the project root after the T=2 patch (this archive also includes that patch).
-Random layouts enforce a default gap of 1.0 between safety-inflated circles. Use --min-obstacle-gap on generate_data.py, inference.py or safe_inference.py (random scenario only for inference). Existing datasets are unchanged. Older checkpoints load with the new default. Same environment seed can now generate different obstacles and endpoints. Zero gap allows touching inflated circles, not overlap. Placement fails explicitly when the requested separation cannot be sampled. This is not a segment-level CBF or a guarantee of convergence.
