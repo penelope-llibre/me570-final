@@ -1,0 +1,7 @@
+{
+  "initial_val_mse": 3.610316412607829,
+  "best_val_mse": 0.18528970193862915,
+  "best_epoch": 86,
+  "final_val_mse": 0.21131579236189524,
+  "training_seconds": 415.65000580000924
+}

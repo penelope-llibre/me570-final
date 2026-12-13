@@ -1,0 +1,3 @@
+obstacles,total_pairs,comparable_pairs,missing_pairs,improved,unchanged,worsened,mean_reduction,net_reduction
+all,500,500,0,232,180,88,1.738,869
+5,500,500,0,232,180,88,1.738,869

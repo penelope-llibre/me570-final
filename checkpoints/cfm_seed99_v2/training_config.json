@@ -1,0 +1,25 @@
+{
+  "data_dir": "data/expert_10000_seed99",
+  "output": "checkpoints\\cfm_seed99_v2",
+  "epochs": 500,
+  "batch_size": 128,
+  "lr": 0.001,
+  "hidden_width": 512,
+  "hidden_layers": 4,
+  "seed": 99,
+  "threads": 2,
+  "device": "cpu",
+  "overfit_steps": 300,
+  "skip_overfit": false,
+  "train_count": 8000,
+  "val_count": 1000,
+  "validation_pair_seed": 1632958224,
+  "tiny_pair_seed": 4292511369,
+  "torch_version": "2.10.0",
+  "numpy_version": "2.5.5",
+  "dataset_sha256": {
+    "manifest.json": "e4be32c11438f22d8871e71e3156d3ff47ba3837271f5aae5e667c84a6a45b0a",
+    "train.npz": "d58a67fbbeef3d53df84a3ae26406f495470083e93a9731818950268b166f829",
+    "val.npz": "45d65f73adcaf30db6491b1113ceac4c60815c627953783d6f804d55365fb871"
+  }
+}
